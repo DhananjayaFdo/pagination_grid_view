@@ -1,0 +1,14 @@
+name: pagination_grid_view_example
+publish_to: 'none'
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  pagination_grid_view:
+    path: ../
+
+flutter:
+  uses-material-design: true
