@@ -1,11 +1,11 @@
 name: pagination_grid_view
 description: A Flutter grid view with built-in pagination, pull-to-refresh, empty states, and loading indicators. Perfect for image galleries, product grids, and any paginated grid layout.
-version: 1.0.0
-# homepage: https://github.com/YOURUSERNAME/pagination_grid_view
-# repository: https://github.com/YOURUSERNAME/pagination_grid_view
+version: 1.0.1
+# homepage: https://github.com/DhananjayaFdo/pagination_grid_view
+# repository: https://github.com/DhananjayaFdo/pagination_grid_view
 
 environment:
-  sdk: '>=3.0.0 <4.0.0'
+  sdk: ">=3.0.0 <4.0.0"
   flutter: ">=3.0.0"
 
 dependencies:

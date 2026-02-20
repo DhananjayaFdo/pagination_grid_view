@@ -212,16 +212,17 @@ class _PaginationGridViewState<T> extends State<PaginationGridView<T>> {
 
     // Build grid with items
     return ListView(
+      padding: widget.padding ?? const EdgeInsets.all(16),
       controller: _scrollController,
       physics: widget.physics,
       shrinkWrap: widget.shrinkWrap,
+      primary: widget.primary,
+      reverse: widget.reverse,
       children: [
         GridView.builder(
           shrinkWrap: true,
-          padding: widget.padding ?? const EdgeInsets.all(16),
+          padding: EdgeInsets.zero,
           physics: NeverScrollableScrollPhysics(),
-          primary: widget.primary,
-          reverse: widget.reverse,
           gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
             crossAxisCount: widget.crossAxisCount,
             childAspectRatio: widget.childAspectRatio,

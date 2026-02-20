@@ -12,7 +12,7 @@ A Flutter grid view widget with built-in pagination support. Automatically loads
 📐 **Responsive** - Fixed columns or max extent mode  
 ⚡ **Zero Dependencies** - Pure Flutter  
 🎯 **Type Safe** - Generic support for any data type  
-🚀 **Easy to Use** - Simple, intuitive API  
+🚀 **Easy to Use** - Simple, intuitive API
 
 ---
 
@@ -20,7 +20,7 @@ A Flutter grid view widget with built-in pagination support. Automatically loads
 
 ```yaml
 dependencies:
-  pagination_grid_view: ^1.0.0
+  pagination_grid_view: ^1.0.1
 ```
 
 ---
@@ -140,7 +140,7 @@ PaginationGridView<Item>(
   crossAxisCount: 2,
   hasMoreData: hasMore,
   isLoading: isLoadingInitial,
-  
+
   // Custom loading indicator
   loadingWidget: Column(
     mainAxisAlignment: MainAxisAlignment.center,
@@ -150,7 +150,7 @@ PaginationGridView<Item>(
       Text('Loading awesome content...'),
     ],
   ),
-  
+
   // Custom empty state
   emptyWidget: Column(
     mainAxisAlignment: MainAxisAlignment.center,
@@ -224,39 +224,39 @@ PaginationGridView<Pin>(
 
 ### PaginationGridView Parameters
 
-| Parameter | Type | Default | Description |
-|-----------|------|---------|-------------|
-| `items` | `List<T>` | required | List of items to display |
-| `itemBuilder` | `Widget Function(...)` | required | Builder for each item |
-| `onLoadMore` | `Future<void> Function()` | required | Called to load more data |
-| `hasMoreData` | `bool` | required | Whether there's more data |
-| `crossAxisCount` | `int` | 2 | Number of columns |
-| `childAspectRatio` | `double` | 1.0 | Width/height ratio |
-| `crossAxisSpacing` | `double` | 10.0 | Horizontal spacing |
-| `mainAxisSpacing` | `double` | 10.0 | Vertical spacing |
-| `enablePullToRefresh` | `bool` | true | Enable refresh gesture |
-| `onRefresh` | `Future<void> Function()?` | null | Refresh callback |
-| `isLoading` | `bool` | false | Initial loading state |
-| `loadingWidget` | `Widget?` | null | Custom loading indicator |
-| `emptyWidget` | `Widget?` | null | Custom empty state |
-| `errorWidget` | `Widget?` | null | Custom error widget |
-| `hasError` | `bool` | false | Error state |
-| `padding` | `EdgeInsetsGeometry?` | 16 all | Grid padding |
-| `loadMoreThreshold` | `double` | 0.8 | Trigger distance (0-1) |
-| `showLoadingAtBottom` | `bool` | true | Show bottom loader |
-| `scrollController` | `ScrollController?` | null | Custom controller |
-| `physics` | `ScrollPhysics?` | null | Scroll physics |
-| `shrinkWrap` | `bool` | false | Shrink wrap |
-| `primary` | `bool?` | null | Primary scroll view |
-| `reverse` | `bool` | false | Reverse grid |
+| Parameter             | Type                       | Default  | Description               |
+| --------------------- | -------------------------- | -------- | ------------------------- |
+| `items`               | `List<T>`                  | required | List of items to display  |
+| `itemBuilder`         | `Widget Function(...)`     | required | Builder for each item     |
+| `onLoadMore`          | `Future<void> Function()`  | required | Called to load more data  |
+| `hasMoreData`         | `bool`                     | required | Whether there's more data |
+| `crossAxisCount`      | `int`                      | 2        | Number of columns         |
+| `childAspectRatio`    | `double`                   | 1.0      | Width/height ratio        |
+| `crossAxisSpacing`    | `double`                   | 10.0     | Horizontal spacing        |
+| `mainAxisSpacing`     | `double`                   | 10.0     | Vertical spacing          |
+| `enablePullToRefresh` | `bool`                     | true     | Enable refresh gesture    |
+| `onRefresh`           | `Future<void> Function()?` | null     | Refresh callback          |
+| `isLoading`           | `bool`                     | false    | Initial loading state     |
+| `loadingWidget`       | `Widget?`                  | null     | Custom loading indicator  |
+| `emptyWidget`         | `Widget?`                  | null     | Custom empty state        |
+| `errorWidget`         | `Widget?`                  | null     | Custom error widget       |
+| `hasError`            | `bool`                     | false    | Error state               |
+| `padding`             | `EdgeInsetsGeometry?`      | 16 all   | Grid padding              |
+| `loadMoreThreshold`   | `double`                   | 0.8      | Trigger distance (0-1)    |
+| `showLoadingAtBottom` | `bool`                     | true     | Show bottom loader        |
+| `scrollController`    | `ScrollController?`        | null     | Custom controller         |
+| `physics`             | `ScrollPhysics?`           | null     | Scroll physics            |
+| `shrinkWrap`          | `bool`                     | false    | Shrink wrap               |
+| `primary`             | `bool?`                    | null     | Primary scroll view       |
+| `reverse`             | `bool`                     | false    | Reverse grid              |
 
 ### PaginationGridView.extent Parameters
 
 All above parameters, plus:
 
-| Parameter | Type | Default | Description |
-|-----------|------|---------|-------------|
-| `maxCrossAxisExtent` | `double` | 200 | Max item width |
+| Parameter            | Type     | Default | Description    |
+| -------------------- | -------- | ------- | -------------- |
+| `maxCrossAxisExtent` | `double` | 200     | Max item width |
 
 ---
 
@@ -321,7 +321,7 @@ Consumer<ProductProvider>(
 ✅ Social media feeds (grid view)  
 ✅ File browsers  
 ✅ Icon pickers  
-✅ Category selectors  
+✅ Category selectors
 
 ---
 
@@ -331,5 +331,5 @@ MIT License - see [LICENSE](LICENSE) file.
 
 ## Support
 
-⭐ [Star on GitHub](https://github.com/YOURUSERNAME/pagination_grid_view)  
-🐛 [Report Issues](https://github.com/YOURUSERNAME/pagination_grid_view/issues)
+⭐ [Star on GitHub](https://github.com/DhananjayaFdo/pagination_grid_view)  
+🐛 [Report Issues](https://github.com/DhananjayaFdo/pagination_grid_view/issues)
